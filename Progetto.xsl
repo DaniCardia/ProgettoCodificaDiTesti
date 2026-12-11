@@ -9,7 +9,6 @@
                     LLL1.30
                 </title>
                 <link rel="stylesheet" type="text/css" href="./mycss.css"/>
-                <script src="./myjs.js"></script>
             </head>
             <body>
                 <h1>
@@ -77,7 +76,8 @@
                         <xsl:apply-templates select="//tei:editionStmt"/>
                         <xsl:apply-templates select="//tei:publicationStmt"/>
                     </div>
-                </div>  
+                </div> 
+            <script src="./myjs.js"></script>    
             </body>
         </html>
     </xsl:template>
